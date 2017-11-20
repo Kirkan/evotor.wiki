@@ -1,1 +1,1 @@
-Welcome to the evotor wiki!
+Здесь представлена документация по использованию Эвотор Java SDK.
